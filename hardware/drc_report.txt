@@ -1,0 +1,50 @@
+** Drc report for am_trf_radio.kicad_pcb **
+** Created on 2026-10-26T03:27:18 **
+** Report includes: Errors, Warnings **
+
+** Found 9 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(63.0000 mm, 42.0000 mm): Segment on Edge.Cuts
+    @(35.0000 mm, 41.5200 mm): Polygon of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(63.0000 mm, 42.0000 mm): Segment on Edge.Cuts
+    @(17.8000 mm, 41.5200 mm): Polygon of J5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(63.0000 mm, 42.0000 mm): Segment on Edge.Cuts
+    @(9.6000 mm, 41.5200 mm): Polygon of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(66.0000 mm, 3.0000 mm): Segment on Edge.Cuts
+    @(65.6200 mm, 22.0000 mm): Polygon of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(63.0000 mm, 42.0000 mm): Segment on Edge.Cuts
+    @(26.0000 mm, 41.5200 mm): Polygon of J2 on F.Silkscreen
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(62.5000 mm, 38.5000 mm): Footprint MH4
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(3.5000 mm, 3.5000 mm): Footprint MH1
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(62.5000 mm, 3.5000 mm): Footprint MH2
+[lib_footprint_issues]: Footprint 'MountingHole_3.2mm' not found in library 'MountingHole'
+    Local override; warning
+    @(3.5000 mm, 38.5000 mm): Footprint MH3
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

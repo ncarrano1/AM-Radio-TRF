@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# KiCad per-user and backup files
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.bak
+*.bak_*
+_autosave-*
+~*.lck
+
+# Simulation scratch
+*.raw
+*.log

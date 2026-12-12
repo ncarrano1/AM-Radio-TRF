@@ -1,0 +1,21 @@
+Comment,Designator,Footprint,LCSC Part #,Notes
+100nF 50V X7R 0603,"C1,C2,C11",C_0603_1608Metric,C14663,
+10nF 50V X7R 0603,C3,C_0603_1608Metric,C57112,
+2.2nF 50V X7R 0603,C4,C_0603_1608Metric,C1588,
+1uF 25V X5R 0603,C5,C_0603_1608Metric,C15849,
+47nF 50V X7R 0603,C9,C_0603_1608Metric,C1623,
+10uF 16V SMD electrolytic 5x5.4 (Honor/ROQANG RVT1C100M0505),"C6,C7",CP_Elec_5x5.4,C335978,
+"100uF 16V SMD electrolytic 6.3x5.4 (Honor RVT1C101M0605, same 6.3mm pad pattern)","C10,C12",CP_Elec_6.3x7.7,C37308,alt: C3339 (100uF 35V 6.3x7.7)
+220uF 16V SMD electrolytic 6.3x7.7 (Honor RVT1C221M0607),C8,CP_Elec_6.3x7.7,C3342,
+1N4148W SOD-123,"D1,D2",D_SOD-123,C81598,
+MMBT3904 SOT-23,Q1,SOT-23,C20526,
+LM386MX-1 SOIC-8,U1,SOIC-8_3.9x4.9mm_P1.27mm,C23573,
+47k 1% 0603,R1,R_0603_1608Metric,C25819,
+10k 1% 0603,"R2,R5",R_0603_1608Metric,C25804,
+1k 1% 0603,R3,R_0603_1608Metric,C21190,
+4.7k 1% 0603,R4,R_0603_1608Metric,C23162,
+10R 1% 0603,R6,R_0603_1608Metric,C22859,
+100R 1% 0603,R7,R_0603_1608Metric,C22775,
+2.2M 1% 0603,R8,R_0603_1608Metric,,let JLC BOM tool match
+"Screw terminal 3.5mm pitch 2P, single-row straight pins (KF350-3.5-2P)","J1,J2,J3,J4,J5",TerminalBlock 3.5mm 1x02 THT,C474892,"THT. J1+J5 sit side by side to form the 4-way antenna terminal. Alt: Kangnex WJ250A-3.5-02P (C8421), Phoenix 1984617"
+"10k potentiometer, 9mm vertical PCB mount, Alps RK09K113 type (linear ok)",RV1,Potentiometer_Alps_RK09K_Single_Vertical,C202373,"THT - verify stock/taper; RK09K1130 series, vertical"
