@@ -50,7 +50,7 @@ That trade is accepted for REV A. The loop's directivity helps in practice (see 
 
 The main winding of the loop (L1) and the polyvaricon (J2) form a parallel resonant tank:
 
-$$f_0 = \frac{1}{2\pi\sqrt{L\,(C_\text{poly} + C_\text{stray})}}$$
+$$f_0 = \frac{1}{2\pi\sqrt{L\ (C_\text{poly} + C_\text{stray})}}$$
 
 The PTT-223P polyvaricon has two AM sections (≈ 60 pF and ≈ 140 pF). Both are paralleled for
 the widest swing, ≈ 15–195 pF, plus about 20 pF of loop self-capacitance and wiring. That
@@ -78,7 +78,7 @@ hand replaced it:
 
 - **More signal.** The induced EMF of a loop is
 
-  $$\mathcal{E} = 2\pi\,\frac{N A}{\lambda}\,E \approx 44\ \mu\text{V per mV/m at 1 MHz}$$
+  $$\mathcal{E} = 2\pi\ \frac{N A}{\lambda}\ E \approx 44\ \mu\text{V per mV/m at 1 MHz}$$
 
   for 24 turns on 40 × 22 cm (A = 0.088 m²).
 - **Higher Q.** An air-core loop of thick wire has lower loss than a small ferrite coil, and Q
@@ -122,7 +122,7 @@ single-layer value. Both effects only move the tuning range slightly.
 It is one antenna wound as a transformer:
 
 - The **main winding** with the polyvaricon is the frequency-selective tank. At resonance its
-  impedance is very high: $R_p = Q_0\,\omega L \approx 250 \times 2.6\ \text{k}\Omega \approx 660\ \text{k}\Omega$.
+  impedance is very high: $R_p = Q_0\ \omega L \approx 250 \times 2.6\ \text{k}\Omega \approx 660\ \text{k}\Omega$.
 - Q1's base and bias network look like about 2.5 kΩ. Connected straight across the tank, that
   would collapse the loaded Q to about 1, and every station would arrive at once.
 - The **2-turn link** steps the impedance down by
@@ -139,11 +139,11 @@ A common-emitter MMBT3904 fed from the link winding.
 
 | Item | Value | Reasoning |
 |---|---|---|
-| Base bias R1/R2 | 47 k / 10 k | $V_B = V_\text{RF}\,\frac{R_2}{R_1+R_2} \approx 1.6\ \text{V}$. Stiff enough that β spread doesn't move the operating point. C1 (100 nF) grounds the cold end of the link at RF. |
+| Base bias R1/R2 | 47 k / 10 k | $V_B = V_\text{RF}\ \frac{R_2}{R_1+R_2} \approx 1.6\ \text{V}$. Stiff enough that β spread doesn't move the operating point. C1 (100 nF) grounds the cold end of the link at RF. |
 | Emitter R3 | 1 k | $I_C \approx (V_B - 0.65)/R_3 \approx 0.9\ \text{mA}$ (simulated 0.84 mA) |
 | Emitter bypass C2 | 100 nF | 1.6 Ω at 1 MHz, so full gain at RF while R3 still stabilises DC |
 | Collector load R4 | 4.7 k | Puts the collector near mid-rail (4.9 V simulated) for maximum swing |
-| Gain | ≈ 44 dB | $A_v \approx g_m R_4 = (I_C/V_T)\,R_4 \approx 160$ |
+| Gain | ≈ 44 dB | $A_v \approx g_m R_4 = (I_C/V_T)\ R_4 \approx 160$ |
 | Output coupling C3 | 10 nF | 16 Ω at 1 MHz into the detector |
 
 The RF gain exists to lift the signal above the silicon diodes' ≈ 0.3–0.6 V knee. Without it,
@@ -193,7 +193,7 @@ strongest local stations.
 | C7 | 10 µF, pins 1–8 | Bypasses the internal 1.35 kΩ, so gain goes from 20 to 200 (46 dB). Simulated: 45.6 dB. |
 | C6 | 10 µF on BYPASS (pin 7) | Improves supply rejection, which matters with a 9 V battery feeding both stages |
 | R6 + C9 | 10 Ω + 47 nF Zobel | Keeps the LM386 stable into the speaker's inductive load |
-| C8 | 220 µF | Output coupling: $f_{-3\,\text{dB}} = 1/(2\pi \cdot 8\ \Omega \cdot 220\ \mu\text{F}) \approx 90\ \text{Hz}$. Together with C7 the simulated low-end corner is 160 Hz, fine for a small speaker. |
+| C8 | 220 µF | Output coupling: $f_{-3\ \text{dB}} = 1/(2\pi \cdot 8\ \Omega \cdot 220\ \mu\text{F}) \approx 90\ \text{Hz}$. Together with C7 the simulated low-end corner is 160 Hz, fine for a small speaker. |
 
 Total gain from the antenna EMF to the speaker is roughly 60 dB of RF gain (tank Q plus Q1) and
 46 dB of audio gain, with the detector between them.
