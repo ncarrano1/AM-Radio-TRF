@@ -35,13 +35,9 @@ station or nulls another.
 |---|---|---|
 | ![Assembled board](docs/images/photo_assembled_board.jpg) | ![Frame loop antenna](docs/images/photo_frame_loop_antenna.jpg) | ![Polyvaricon tabs](docs/images/photo_polyvaricon_tabs.jpg) |
 
-## Schematic and layout
+## Schematic
 
 ![Schematic](docs/images/schematic.png)
-
-| Top | Bottom (mirrored) |
-|---|---|
-| ![PCB top](docs/images/pcb_top_layout.png) | ![PCB bottom](docs/images/pcb_bottom_layout.png) |
 
 The full schematic is in [`hardware/am_trf_radio_schematic.pdf`](hardware/am_trf_radio_schematic.pdf).
 

@@ -231,8 +231,6 @@ orientation is wire entry facing outward over the board edge, screws on top.
 
 ## PCB layout
 
-![PCB top](images/pcb_top_layout.png)
-
 | Decision | Reason |
 |---|---|
 | 66 × 42 mm, 2 layers, 3 mm corner radius, 4 × M3 holes | Compact enough to mount in a small box, big enough for a clean block layout and terminals along the edges |
@@ -243,8 +241,6 @@ orientation is wire entry facing outward over the board edge, screws on top.
 | No thermal reliefs on the pour | Solid pad connections. All soldering is done by machine, so heat-sinking into the pour isn't a problem. |
 | Net classes: power nets (+9V, GND, VRF, LM386 output) 0.5 mm; signal 0.25 mm | Current capacity where it matters, density elsewhere |
 | Reference designators moved to the fab layer | Cleaner silkscreen. The assembly drawing (`fab/am_trf_radio_assembly_top.pdf`) still has them. |
-
-![PCB bottom (mirrored)](images/pcb_bottom_layout.png)
 
 DRC ([`hardware/drc_report.txt`](../hardware/drc_report.txt)): **0 errors, 0 unconnected
 items**. The 9 warnings are cosmetic: 5 terminal-block silkscreen outlines clipped at the board
