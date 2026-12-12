@@ -58,3 +58,4 @@ sim/        ngspice model of the as-built radio, run script, LTspice-compatible 
 docs/       Design notes, simulation write-up, BOM, images, off-board parts spreadsheet
 tools/      Python helpers used during layout (per-pad GND vias, silkscreen block frames)
 ```
+
