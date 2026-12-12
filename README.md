@@ -27,17 +27,7 @@ station or nulls another.
 
 ## Block diagram
 
-```mermaid
-flowchart LR
-    A["Frame loop<br/>24 t, 421 µH"] -->|"tank"| T["Polyvaricon<br/>15–195 pF"]
-    A -->|"2-turn link<br/>≈ 9 : 1 step-down"| Q["RF amp<br/>MMBT3904, ≈ 44 dB"]
-    Q --> D["Envelope detector<br/>voltage doubler + R8 bias"]
-    D --> V["Volume<br/>RV1 10 k"]
-    V --> U["LM386<br/>gain 200"]
-    U --> S["Speaker 8 Ω"]
-    B["9 V battery"] --> F["R7 / C12<br/>RF supply filter"] --> Q
-    B --> U
-```
+![Block diagram](docs/images/block_diagram.svg)
 
 ## Photos
 
@@ -60,10 +50,8 @@ The full schematic is in [`hardware/am_trf_radio_schematic.pdf`](hardware/am_trf
 | Document | Contents |
 |---|---|
 | [Design decisions](docs/design.md) | Every block, the equations behind each value, alternatives considered, known limitations |
-| [Simulation results](docs/simulation.md) | ngspice model, tuning and selectivity, transient waveforms, detector sensitivity, audio response |
-| [Build guide](docs/build.md) | Ordering, winding the loop, wiring the terminals, first power-up, troubleshooting |
+| [Simulation results](docs/simulation.md) | ngspice model, tuning and selectivity, transient waveforms, detector sensitivity, audio response (regenerate with `python3 sim/run_sims.py`) |
 | [Bill of materials](docs/bom.md) | On-board parts (JLCPCB/LCSC) and off-board parts |
-| [Assembly manual (PDF)](docs/AM_TRF_Radio_Assembly_Manual.pdf) | Printable 7-page build manual with wiring diagram |
 
 ## Repository layout
 
@@ -71,24 +59,6 @@ The full schematic is in [`hardware/am_trf_radio_schematic.pdf`](hardware/am_trf
 hardware/   KiCad project (schematic, PCB, project file), schematic PDF, DRC report
 fab/        JLCPCB production files: Gerber zip (+ unzipped), BOM, CPL, assembly drawing
 sim/        ngspice model of the as-built radio, run script, LTspice-compatible netlists, results
-docs/       Design notes, simulation write-up, build guide, BOM, images, assembly manual,
-            off-board parts spreadsheet
+docs/       Design notes, simulation write-up, BOM, images, off-board parts spreadsheet
 tools/      Python helpers used during layout (per-pad GND vias, silkscreen block frames)
 ```
-
-## Ordering boards
-
-Upload `fab/am_trf_radio_gerbers.zip` to JLCPCB (2 layers, 1.6 mm), turn on PCB assembly for the
-top side, then upload `fab/am_trf_radio_JLC_BOM.csv` and `fab/am_trf_radio_JLC_CPL.csv`. The five
-screw terminals and RV1 are through-hole, so JLC's THT assembly option has to be on. See
-[docs/bom.md](docs/bom.md) for part numbers and substitutes.
-
-## Re-running the simulations
-
-```bash
-sudo apt install ngspice          # or: brew install ngspice
-pip install numpy matplotlib
-python3 sim/run_sims.py           # about 30 s; rewrites sim/results/ and docs/images/sim_*.png
-```
-
-The decks in `sim/netlists/` also open directly in LTspice.
